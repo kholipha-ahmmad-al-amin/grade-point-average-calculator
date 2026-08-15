@@ -1,0 +1,7 @@
+{
+  "name": "grade-point-average-calculator",
+  "title": "Grade Point Average Calculator",
+  "description": "Calculates GPA from course credits and grade points.",
+  "kind": "web",
+  "index": 45
+}
